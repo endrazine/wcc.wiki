@@ -1,9 +1,3 @@
-
-
-#     The Witchcraft Compiler Collection
-
-Welcome to the Witchcraft Compiler Collection wiki!
-
 ## Getting Started
 
 This page documents how to download, compile and install WCC.
