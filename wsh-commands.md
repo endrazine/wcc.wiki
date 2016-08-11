@@ -179,3 +179,33 @@ The shell command instanciates an instance of /bin/sh from the wsh interpreter. 
 
 	> 
 
+### The exec command
+
+The exec command allows running an external command from the wsh interpreter.
+
+Here is the detailed help page for the exec command :
+
+	> help("exec")
+
+		WSH HELP FOR COMMAND exec
+
+
+	NAME
+
+		exec
+
+	SYNOPSIS
+
+		exec <command>
+
+	DESCRIPTION
+
+		Run <command> via the system() library call.
+
+	RETURN VALUES
+
+		None. Returns uppon <command> termination.
+
+
+	> 
+
