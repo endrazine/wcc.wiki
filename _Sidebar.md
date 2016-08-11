@@ -1,4 +1,5 @@
-## user feedback
-> “They did not know it was impossible so they did it”
+## Contribute
 
-Mark Twain
+The Witchcraft Compiler Collection is Licensed under the MIT License.
+
+Feel free to contribute.
