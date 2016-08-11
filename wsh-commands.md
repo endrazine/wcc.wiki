@@ -86,6 +86,7 @@ The quit command terminates the main wsh process and exits the wsh interpreter.
 
 Here is the help page for quit
 
+
 	> help("quit")
 
 		WSH HELP FOR COMMAND quit
@@ -118,30 +119,31 @@ The exit command behaves much like the quit command.
 
 Here is the detailed help for the exit command:
 
-> help("exit")
 
-	WSH HELP FOR COMMAND exit
+	> help("exit")
 
-
-NAME
-
-	exit
-
-SYNOPSIS
-
-	exit 
-
-DESCRIPTION
-
-	Exit wsh.
-
-RETURN VALUES
-
-	Does not return : exit wsh
+		WSH HELP FOR COMMAND exit
 
 
+	NAME
 
-> 
+		exit
+
+	SYNOPSIS
+
+		exit 
+
+	DESCRIPTION
+
+		Exit wsh.
+
+	RETURN VALUES
+
+		Does not return : exit wsh
+
+
+
+	> 
 
 
 #### Note on the exit command versus exit() function
