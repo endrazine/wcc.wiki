@@ -85,9 +85,9 @@ Here is an exemple binary compiled as Position Independant Executable and not re
 Finally, here is what a libified shared library looks like:
 
 
-	jonathan@blackbox:~$ file /tmp/ls.o 
-	/tmp/ls.o: ELF 64-bit LSB  relocatable, x86-64, version 1 (SYSV), not stripped
-	jonathan@blackbox:~$ readelf -h /tmp/ls.o
+	jonathan@blackbox:~$ file /tmp/ls.so 
+	/tmp/ls.so: ELF 64-bit LSB  shared object, x86-64, version 1 (SYSV), dynamically linked, BuildID[sha1]=04fd28208b659339be2711ea5f6d3485b6117da6, not stripped
+	jonathan@blackbox:~$ readelf -h /tmp/ls.so 
 	ELF Header:
 	  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
 	  Class:                             ELF64
@@ -95,19 +95,18 @@ Finally, here is what a libified shared library looks like:
 	  Version:                           1 (current)
 	  OS/ABI:                            UNIX - System V
 	  ABI Version:                       0
-	  Type:                              REL (Relocatable file)
+	  Type:                              DYN (Shared object file)
 	  Machine:                           Advanced Micro Devices X86-64
 	  Version:                           0x1
-	  Entry point address:               0x0
-	  Start of program headers:          0 (bytes into file)
-	  Start of section headers:          2348624 (bytes into file)
+	  Entry point address:               0x6200
+	  Start of program headers:          64 (bytes into file)
+	  Start of section headers:          2261504 (bytes into file)
 	  Flags:                             0x0
 	  Size of this header:               64 (bytes)
-	  Size of program headers:           0 (bytes)
-	  Number of program headers:         0
+	  Size of program headers:           56 (bytes)
+	  Number of program headers:         6
 	  Size of section headers:           64 (bytes)
-	  Number of section headers:         9
-	  Section header string table index: 8
+	  Number of section headers:         27
+	  Section header string table index: 24
 	jonathan@blackbox:~$ 
-
 
