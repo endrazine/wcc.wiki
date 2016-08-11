@@ -4,4 +4,4 @@
 
 Welcome to the Witchcraft Compiler Collection wiki!
 
-## Getting Started
+
