@@ -2,6 +2,9 @@
 
 #     The Witchcraft Compiler Collection
 
-Welcome to the Witchcraft Compiler Collection wiki!
+Welcome to the Witchcraft Compiler Collection User Manual.
+Feel free to edit and contribute to this wiki.
 
-### You can use the sidebar menu to navigate this wiki quickly.
+The latest version of this manual is available at https://github.com/endrazine/wcc/wiki
+
+### You can use the sidebar menu to navigate this manual quickly.
