@@ -179,7 +179,7 @@ The shell command instanciates an instance of /bin/sh from the wsh interpreter. 
 
 	> 
 
-### The exec command
+### exec
 
 The exec command allows running an external command from the wsh interpreter.
 
@@ -210,7 +210,7 @@ Here is the detailed help page for the exec command :
 	> 
 
 
-### The clear command
+### clear
 
 The clear command clears the terminal. Its detailed help follows:
 
