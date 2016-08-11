@@ -1572,3 +1572,11 @@ In order to observe more closely the output of wcc, let's take a look at /tmp/ls
 
 	No version information found in this file.
 	jonathan@blackbox:~$
+
+
+It is worth in particular noticing that wcc rebuilt different types of relocations under the new .rela.all section. It also stipped the relevant sections and rebuilt a symbol table. On this last topic, it is also worth noticing that wcc created new symbols named internal_00XXXXXX where 0xXXXXXX is the address of a static function within the binary, not normally exported. Finally, wcc also makes used of additional symbol tables to find the address of additional functions if available.
+
+
+### Help needed
+
+Extending supported relocations types and architectures would be great.
