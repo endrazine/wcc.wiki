@@ -3,6 +3,8 @@
 ### help
 
 Simply typing help in the wsh interpreter displays the following help
+
+
 	> help
 	  [Shell commands]
 
@@ -78,4 +80,100 @@ The advanced help for help follow:
 	> 
 
 
-### 
+### quit
+
+The quit command terminates the main wsh process and exits the wsh interpreter.
+
+Here is the help page for quit
+
+	> help("quit")
+
+		WSH HELP FOR COMMAND quit
+
+
+	NAME
+
+		quit
+
+	SYNOPSIS
+
+		quit 
+
+	DESCRIPTION
+
+		Exit wsh.
+
+	RETURN VALUES
+
+		Does not return : exit wsh
+
+
+
+	> 
+
+
+### exit
+
+The exit command behaves much like the quit command.
+
+Here is the detailed help for the exit command:
+
+> help("exit")
+
+	WSH HELP FOR COMMAND exit
+
+
+NAME
+
+	exit
+
+SYNOPSIS
+
+	exit 
+
+DESCRIPTION
+
+	Exit wsh.
+
+RETURN VALUES
+
+	Does not return : exit wsh
+
+
+
+> 
+
+
+#### Note on the exit command versus exit() function
+
+It is worth noticing that typing exit(0) in the terminal does something different entirely : this will result in calling the function exit(), typically from the C library, with the parameter 0.
+
+
+### shell
+
+The shell command instanciates an instance of /bin/sh from the wsh interpreter. Terminating the /bin/sh session will allow returning in the parent wsh session.
+
+	> help("shell")
+
+		WSH HELP FOR COMMAND shell
+
+
+	NAME
+
+		shell
+
+	SYNOPSIS
+
+		shell [command]
+
+	DESCRIPTION
+
+		Run a /bin/sh shell.
+
+	RETURN VALUES
+
+		None. Returns uppon shell termination.
+
+
+	> 
+
