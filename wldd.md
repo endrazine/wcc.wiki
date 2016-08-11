@@ -16,3 +16,10 @@ The following command displays shared libraries compilation flags as passed to g
 	jonathan@blackbox:~$ wldd /bin/ls
 	-lselinux -lacl -lc -lpcre -ldl -lattr 
 	jonathan@blackbox:~$
+
+The following command displays the compilation flags relative to shared libraries used when conpiling /usr/sbin/apache2:
+
+	jonathan@blackbox:~$ wldd /usr/sbin/apache2
+	-lpcre -laprutil-1 -lapr-1 -lpthread -lc -lcrypt -lexpat -luuid -ldl 
+	jonathan@blackbox:~$ 
+
