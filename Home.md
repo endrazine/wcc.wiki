@@ -8,4 +8,4 @@ Feel free to edit and contribute to this wiki.
 
 The latest version of this manual is available at https://github.com/endrazine/wcc/wiki
 
-### You can use the sidebar menu to navigate this manual quickly.
+##### You can use the sidebar menu to navigate this manual quickly.
