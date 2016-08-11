@@ -179,6 +179,19 @@ The shell command instanciates an instance of /bin/sh from the wsh interpreter. 
 
 	> 
 
+#### example usage of the shell command
+
+From the wsh interpreter, the following commands start a /bin/sh shell, run the /bin/id application from this shell, and finally calls exit, which terminates the /bin/sh session and returns into the wsh interpreter.
+
+
+	> shell
+	$ id
+	uid=1001(jonathan) gid=1001(jonathan) groups=1001(jonathan)
+	$ exit
+	> 
+
+
+
 ### exec
 
 The exec command allows running an external command from the wsh interpreter.
