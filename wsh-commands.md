@@ -209,3 +209,33 @@ Here is the detailed help page for the exec command :
 
 	> 
 
+
+### The clear command
+
+The clear command clears the terminal. Its detailed help follows:
+
+	> help("clear")
+
+		WSH HELP FOR COMMAND clear
+
+
+	NAME
+
+		clear
+
+	SYNOPSIS
+
+		clear 
+
+	DESCRIPTION
+
+		Clear terminal.
+
+	RETURN VALUES
+
+		None.
+
+
+	> 
+
+
