@@ -209,6 +209,15 @@ Here is the detailed help page for the exec command :
 
 	> 
 
+#### Example usage of the exec command
+
+The following command exemplifies calling the uname system utility with the "-a" argument:
+
+	> exec uname -a
+	Linux blackbox 3.13.0-68-generic #111-Ubuntu SMP Fri Nov 6 18:17:06 UTC 2015 x86_64 x86_64 x86_64 GNU/Linux
+	> 
+
+
 
 ### clear
 
