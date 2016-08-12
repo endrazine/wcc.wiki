@@ -1,3 +1,5 @@
+### The Witchcraft Compiler Collection User Manual
+
 Welcome to the Witchcraft Compiler Collection User Manual.
 
 Feel free to edit and contribute to this wiki.
