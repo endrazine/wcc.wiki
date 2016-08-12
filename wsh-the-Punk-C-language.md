@@ -154,7 +154,9 @@ We can now run .wsh scripts directly within wsh without specifying an interprete
 
 
 	jonathan@blackbox:~$ echo 'printf("Hello %s !\n", "World"); exit(3);' >/tmp/hello.wsh
+	jonathan@blackbox:~$ 
 	jonathan@blackbox:~$ chmod +x /tmp/hello.wsh 
+	jonathan@blackbox:~$ 
 	jonathan@blackbox:~$ cat /tmp/hello.wsh 
 	printf("Hello %s !\n", "World"); exit(3);
 	jonathan@blackbox:~$ 
