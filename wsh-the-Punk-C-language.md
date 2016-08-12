@@ -58,12 +58,15 @@ Let's take a look at the following script:
 
 A few things are worth noticing : the open function is only given one parameter when the POSIX standard specifies 2 or 3 :
 
-	_Posix prototypes for function open()_
+	Posix prototypes for function open():
 
 	int open(const char *pathname, int flags);
 	int open(const char *pathname, int flags, mode_t mode);
 
 
+This is made possible by the fact that wsh doesn't need to know the exact type of a function to craft arguments to call it and invoke it. Non provided arguments are implicitely casted to the value 0.
+
+Let us now call this script with wsh, using sshd (and its dependancies) as the API provided for all the functions we will use:
 
 
 	jonathan@blackbox:/usr/share/wcc/scripts$ wsh ./read.wsh /usr/sbin/sshd 
@@ -75,4 +78,7 @@ A few things are worth noticing : the open function is only given one parameter 
 	daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
 	bin:x:2:2:bin:/bin:/
 	jonathan@blackbox:/usr/share/wcc/scripts$ 
+
+
+We just invoked C functions from wsh dynamically, without compilation, and without knowing their prototypes. Not bad ! #Witchcraft
 
