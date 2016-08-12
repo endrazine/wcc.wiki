@@ -31,6 +31,88 @@ The wcc compiler takes binaries (ELF, PE, ...) as an input and creates valid ELF
 
 	jonathan@blackbox:~$ 
 
+
+###### Options description
+
+
+
+	    -o, --output           <output file>
+
+Speficy the desired output file name. Default: a.out
+
+
+	    -m, --march            <architecture>
+
+Specify the desired output architecture. This option is ignored. Run the 64bit or the 32bit versions of wcc to produce 64 bits or 32 bits binaries respectively.
+
+	    -e, --entrypoint       <0xaddress>
+
+Specify the address of the entry point as found in the ELF header manually.
+
+	    -i, --interpreter      <interpreter>
+
+Specify a new program interpreter to be written to the interpreter segment of the output program.
+
+	    -p, --poison           <poison>
+
+Specify a poison byte to be written in the unused bytes of the output file.
+
+	    -s, --shared
+
+Produce a shared library.
+
+	    -c, --compile
+
+Produce relocatable object files.
+
+	    -S, --static
+
+Produce a static binary.
+
+	    -x, --strip
+
+Do not use the Dynamic symbol table to unstrip the binary. Default: off.
+
+	    -X, --sstrip
+
+Strip more.
+
+	    -E, --exec
+
+Set binary type to ET_EXEC in the ELF header.
+
+	    -C, --core
+
+Set binary type to a Core file in the ELF header.
+
+	    -O, --original
+
+Copy original section headers from input file (which must be an ELF) instead of guessing them from bfd sections. Default: off.
+
+	    -D, --disasm
+
+Display application disassembly.
+
+	    -d, --debug
+
+Enable debug mode (very verbose).
+
+	    -h, --help
+
+Display help.
+
+	    -v, --verbose
+
+Be verbose.
+
+	    -V, --version
+
+Display version number.
+
+
+
+
+
 #### Example usage of wcc
 The primary use of wcc is to "unlink" (undo the work of a linker) ELF binaries, either executables or shared libraries, back into relocatable shared objects.
 The following command line attempts to unlink the binary /bin/ls (from GNU binutils) into a relocatable file named /tmp/ls.o
