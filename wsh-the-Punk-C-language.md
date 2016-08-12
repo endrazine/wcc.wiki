@@ -6,6 +6,12 @@ If you are an academic C teacher, your feelings may be hurt by what you are goin
 
 Punk-C is the language wsh implements by extending a core lua interpreter with the API "reflected" from all the executables and shared libraries loaded in its address space.
 
+## How is Punk C different from C ?
+
+Punk C is not compiled but interpreted. Punk C has no types declarations, does not enforce functions prototypes (wtf?) nor any of the notorious C nightmares. Think C without the problems.
+
+The control statements such as loop iterrators are inherited from lua and do not ressemble those of C. Note: Can we hack this ? :)
+
 ### What is lua ?
 
 Lua is an amazing open source programming language and implementation. Its interpreter is very tiny yet very powerful. For more information on the Lua language, feel free to visit : https://www.lua.org/
