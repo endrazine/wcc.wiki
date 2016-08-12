@@ -87,6 +87,8 @@ It is also worth noticing that arguments have no explicit types. This is made po
 
 Comments start with the "--" marker, and end with the line return as in lua.
 
+#### Running a Witchraft shell script as a wsh argument
+
 Let us now call this script with wsh, using sshd (and its dependancies) as the API provided for all the functions we will use:
 
 
@@ -102,6 +104,30 @@ Let us now call this script with wsh, using sshd (and its dependancies) as the A
 
 
 We just invoked C functions from wsh dynamically, without compilation, and without knowing their prototypes ! #Witchcraft
+
+#### Running a Witchcraft shell script as a standalone program
+
+Let us start by making the read.wsh script executable:
+
+
+	jonathan@blackbox:/usr/share/wcc/scripts$ sudo chmod +x read.wsh
+	jonathan@blackbox:/usr/share/wcc/scripts$ 
+
+
+We can now execute this script on any ELF executable or shared library by passing it as an argument to the script:
+
+
+	jonathan@blackbox:/usr/share/wcc/scripts$ ./read.wsh /usr/sbin/sshd 
+
+	 ** Reading file /etc/passwd
+	 ** Displaying content (100 bytes) of file /etc/passwd:
+
+	root:x:0:0:root:/root:/bin/bash
+	daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+	bin:x:2:2:bin:/bin:/
+	jonathan@blackbox:/usr/share/wcc/scripts$
+
+
 
 
 ### Registering a custom binfmt for .wsh scripts
