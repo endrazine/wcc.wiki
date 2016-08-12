@@ -11,15 +11,29 @@ When compiling C code, it is often required to pass extra arguments to the compi
 	jonathan@blackbox:~$ 
 
 #### Example usage of wldd
+
+
+##### On /bin/ls (ET_EXEC ELF executable)
+
 The following command displays shared libraries compilation flags as passed to gcc when compiling /bin/ls from GNU binutils:
 
 	jonathan@blackbox:~$ wldd /bin/ls
 	-lselinux -lacl -lc -lpcre -ldl -lattr 
 	jonathan@blackbox:~$
 
-The following command displays the compilation flags relative to shared libraries used when conpiling /usr/sbin/apache2:
+##### On apache2 (ET_DYN ELF executable compiled as Position Independant Executable / full ASLR)
+
+The following command displays the compilation flags relative to shared libraries used when compiling /usr/sbin/apache2:
 
 	jonathan@blackbox:~$ wldd /usr/sbin/apache2
 	-lpcre -laprutil-1 -lapr-1 -lpthread -lc -lcrypt -lexpat -luuid -ldl 
+	jonathan@blackbox:~$ 
+
+##### On the openssl shared library
+
+This command can also be ran on shared libraries. The following example displays the same compiler options for the openssl shared library:
+
+	jonathan@blackbox:~$ wldd /usr/lib/x86_64-linux-gnu/libssl.so.0.9.8 
+	-lcrypto -lc -ldl -lz 
 	jonathan@blackbox:~$ 
 
