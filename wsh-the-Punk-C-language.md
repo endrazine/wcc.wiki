@@ -12,3 +12,23 @@ We use quotes around the word "reflected" because strictly speaking there is no 
 
 From a user perspective, this mechanism is transparent. We can call all of the C API present in memory directly from lua. In particular pass arguments to a C function and retrieve its return value.
 
+### Punk-C by example
+
+The following commands examplify how to start wsh by loading the OpenSSH in memory from the path /usr/sbin/sshd.
+Wsh is then instructed to call the getpid() and getenv() functions and print their results. Those two functions do not exist in the Lua API : they are really made available directly from the libc by wsh's reflection mechanism.
+
+
+	jonathan@blackbox:~$ wsh /usr/sbin/sshd 
+	> a = getpid()
+	> print(a)
+	22453
+	> b = getenv("PWD")
+	> print(b)
+	/home/jonathan
+	> exit(3)
+	jonathan@blackbox:~$ echo $?
+	3
+	jonathan@blackbox:~$ 
+
+
+It is worth noticing that the exit() function was here called from libc, and its parameter returned to the parent shell as expected.
