@@ -32,3 +32,47 @@ Wsh is then instructed to call the getpid() and getenv() functions and print the
 
 
 It is worth noticing that the exit() function was too called here via reflection from the C library loaded as an OpenSSH server depedency, and its parameter returned to the parent shell as expected.
+
+
+### Example witchcraft shell scripts
+
+If you installed the Witchrcaft Compiler Collection on your computer, the directory /usr/share/wcc/scripts should contain example scripts.
+
+Let's take a look at the following script:
+
+
+	jonathan@blackbox:/usr/share/wcc/scripts$ cat read.wsh
+	#!/usr/bin/wsh
+
+	 fname="/etc/passwd"
+	 printf("\n ** Reading file %s\n", fname)
+	 mem = malloc(1024)
+	 nread = read(open(fname), mem, 100) -- Composition works
+	 printf(" ** Displaying content (%u bytes) of file %s:\x0a\x0a%s\n", nread, fname, mem)
+	 free(mem)
+	 c = close(fd)
+	 exit(0);
+
+	jonathan@blackbox:/usr/share/wcc/scripts$ 
+
+
+A few things are worth noticing : the open function is only given one parameter when the POSIX standard specifies 2 or 3 :
+
+	_Posix prototypes for function open()_
+
+	int open(const char *pathname, int flags);
+	int open(const char *pathname, int flags, mode_t mode);
+
+
+
+
+	jonathan@blackbox:/usr/share/wcc/scripts$ wsh ./read.wsh /usr/sbin/sshd 
+
+	 ** Reading file /etc/passwd
+	 ** Displaying content (100 bytes) of file /etc/passwd:
+
+	root:x:0:0:root:/root:/bin/bash
+	daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+	bin:x:2:2:bin:/bin:/
+	jonathan@blackbox:/usr/share/wcc/scripts$ 
+
