@@ -37,3 +37,7 @@ This command can also be ran on shared libraries. The following example displays
 	-lcrypto -lc -ldl -lz 
 	jonathan@blackbox:~$ 
 
+
+### Security Caveat
+
+wldd invokes binutils' ldd which in turns loads the binary passed as an argument using its hardcoded dynamic linker. This does run code inside the analysed binary. As such, running wldd on potentially hostile code (eg: malware) is not safe.
