@@ -26,7 +26,7 @@ wld currently only works on ELF binaries. However wld can process ELF executable
 
 If the ELF executable you whish to work with has been compiled with as Position Independant Executable (-pie -fpie compiler flags with gcc or clang), it already is a functional shared library and doesn't need to be libified. In particular, its ELF header is already set to ET_DYN.
 
-Here is an example executable that is of type ET_EXEC and can be libified:
+Here is an example executable that is of type ET_EXEC and can be libified. Mind the Type field set to EXEC:
 
 	jonathan@blackbox:~$ file /bin/ls
 	/bin/ls: ELF 64-bit LSB  executable, x86-64, version 1 (SYSV), dynamically linked (uses shared libs), for GNU/Linux 2.6.24, BuildID[sha1]=8d0966ce81ec6609bbf4aa439c77138e2f48a471, stripped
@@ -54,7 +54,7 @@ Here is an example executable that is of type ET_EXEC and can be libified:
 	jonathan@blackbox:~$ 
 
 
-Here is an exemple binary compiled as Position Independant Executable and not requiring libification to be used as a shared library or loaded in wsh:
+Here is an exemple binary compiled as Position Independant Executable and not requiring libification to be used as a shared library or loaded in wsh. Mind the Type field set to DYN:
 
 	jonathan@blackbox:~$ file /usr/sbin/apache2
 	/usr/sbin/apache2: ELF 64-bit LSB  shared object, x86-64, version 1 (SYSV), dynamically linked (uses shared libs), for GNU/Linux 2.6.24, BuildID[sha1]=02c74092325980f41ca3e1c2995daec1f3b30ea2, stripped
@@ -82,7 +82,7 @@ Here is an exemple binary compiled as Position Independant Executable and not re
 	jonathan@blackbox:~$ 
 
 
-Finally, here is what a libified shared library looks like:
+Finally, here is what a libified shared library looks like. The Type field has been set to DYN by wld during the libification process:
 
 
 	jonathan@blackbox:~$ file /tmp/ls.so 
