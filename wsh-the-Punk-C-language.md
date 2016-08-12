@@ -102,3 +102,9 @@ Let us now call this script with wsh, using sshd (and its dependancies) as the A
 
 We just invoked C functions from wsh dynamically, without compilation, and without knowing their prototypes ! #Witchcraft
 
+
+### Registering a custom binfmt for .wsh scripts
+
+Linux allows to define a binfmt so that the interpreter path can be ommited in wsh scripts. Any file named with the ".wsh" extention and executed will then be executed via the wsh interpreter automatically.
+
+
