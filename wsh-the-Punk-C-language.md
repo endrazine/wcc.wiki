@@ -56,6 +56,8 @@ Let's take a look at the following script:
 	jonathan@blackbox:/usr/share/wcc/scripts$ 
 
 
+The first line of the script instructs the linux kernel where to find the interpreter to execute it. We set this line to the full path of wsh.
+
 A few things are worth noticing : the open function is only given one parameter when the POSIX standard specifies 2 or 3 :
 
 	Posix prototypes for function open():
