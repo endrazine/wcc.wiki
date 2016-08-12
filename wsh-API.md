@@ -1,7 +1,3 @@
-# Witcraft Shell Core API
-
-The following Core API is provided with the Witcraft Shell wsh
-
 ## Core API Overview
 
 ### basic functions
