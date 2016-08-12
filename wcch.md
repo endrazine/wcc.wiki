@@ -1,3 +1,13 @@
+#### wcch command line options
+
+wcch takes a single mandatory argument : the path to an ELF executable or shared library.
+
+	wcch </path/to/binary>
+
+
+wcch will generate minimal C header files suitable for compiling C code against the binary given as argument.
+
+
 #### Example usage of wcch
 
 The following command instructs wcch to generate C headers from the apache2 executable and redirects the output from the standard output to a file named /tmp/apache2.h ready for use as a header in a C application.
