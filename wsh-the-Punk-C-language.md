@@ -68,6 +68,8 @@ A few things are worth noticing : the open function is only given one parameter 
 
 This is made possible by the fact that wsh doesn't need to know the exact type of a function to craft arguments to call it and invoke it. Non provided arguments are implicitely casted to the value 0.
 
+It is also worth noticing that arguments have no explicit types. This is made possible by the Lua typing mechanism.
+
 Let us now call this script with wsh, using sshd (and its dependancies) as the API provided for all the functions we will use:
 
 
