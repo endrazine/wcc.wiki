@@ -10,7 +10,9 @@ Punk-C is the language wsh implements by extending a core lua interpreter with t
 
 Punk C is not compiled but interpreted. Punk C has no types declarations, does not enforce functions prototypes (wtf?) nor any of the notorious C nightmares. Think C without the problems.
 
-The control statements such as loop iterrators are inherited from lua and do not ressemble those of C. Note: Can we hack this ? :)
+The control statements such as loop iterrators are inherited from lua and do not ressemble those of C.
+
+Note/TODO: Can we hack this last statement by modifying the lua grammars ? :)
 
 ### What is lua ?
 
