@@ -88,5 +88,5 @@ Let us now call this script with wsh, using sshd (and its dependancies) as the A
 	jonathan@blackbox:/usr/share/wcc/scripts$ 
 
 
-We just invoked C functions from wsh dynamically, without compilation, and without knowing their prototypes. Not bad ! #Witchcraft
+We just invoked C functions from wsh dynamically, without compilation, and without knowing their prototypes ! #Witchcraft
 
