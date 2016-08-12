@@ -5404,4 +5404,6 @@ Here is the actual content of the generated /tmp/apache2.h file:
 	void *uuid_generate();
 
 
+#### How is this useful ?
+
 It is worth mentioning that both gcc and clang will happily use the above mention function prototypes when compiling C code making use of them. This is great news : it means we can now call those functions from C without actually knowing their exact prototypes (such as arguments number and types).
