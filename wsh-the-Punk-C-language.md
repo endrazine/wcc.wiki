@@ -56,7 +56,7 @@ Let's take a look at the following script:
 	jonathan@blackbox:/usr/share/wcc/scripts$ 
 
 
-This script attempts to open the /etc/password type and read 100 bytes of its content into a buffer of 1024 bytes pre allocated in the heap. This content is then displayed, the allocated heap memory freed and the opened file descriptor closed, before exiting with return value 0 (success, no errors).
+This script attempts to open the /etc/password file and read 100 bytes of its content into a buffer of 1024 bytes pre allocated in the heap. This content is then displayed, the allocated heap memory freed and the opened file descriptor closed, before exiting with return value 0 (success, no errors).
 
 The first line of the script instructs the linux kernel where to find the interpreter to execute it. We set this line to the full path of wsh.
 
