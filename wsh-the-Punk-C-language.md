@@ -1,6 +1,6 @@
 ## Disclaimer
 
-If you are an academic C teacher, your feelings may be hurt by what you are going to read in this page and what we are doing to your very dear and beautiful language. We are actually not too sorry about it ;)
+If you are an academic C teacher, your feelings may be hurt by what you are going to read in this page and what we are doing to your very dear and beautiful language. We are actually not too sorry about it ;) #Enjoy
 
 ## What is Punk-C ?
 
