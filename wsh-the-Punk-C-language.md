@@ -31,4 +31,4 @@ Wsh is then instructed to call the getpid() and getenv() functions and print the
 	jonathan@blackbox:~$ 
 
 
-It is worth noticing that the exit() function was here called from libc, and its parameter returned to the parent shell as expected.
+It is worth noticing that the exit() function was too called here via reflection from the C library loaded as an OpenSSH server depedency, and its parameter returned to the parent shell as expected.
