@@ -122,3 +122,15 @@ You can verify if this command worked by viewing the corresponding entry under /
 	extension .wsh
 	jonathan@blackbox:~$ 
 
+
+
+We can now run .wsh scripts directly within wsh without specifying an interpreter :
+
+
+	jonathan@blackbox:~$ echo 'printf("Hello %s !\n", "World"); exit(3);' >/tmp/hello.wsh
+	jonathan@blackbox:~$ chmod +x /tmp/hello.wsh 
+	jonathan@blackbox:~$ /tmp/hello.wsh /usr/sbin/apache2
+	Hello World !
+	jonathan@blackbox:~$ echo $?
+	3
+	jonathan@blackbox:~$ 
