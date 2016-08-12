@@ -67,6 +67,7 @@ Let's take a look at the following script:
 
 	jonathan@blackbox:/usr/share/wcc/scripts$ 
 
+Conventionally, wsh scripts names end with the ".wsh" extension.
 
 This script attempts to open the /etc/password file and read 100 bytes of its content into a buffer of 1024 bytes pre allocated in the heap. This content is then displayed, the allocated heap memory freed and the opened file descriptor closed, before exiting with return value 0 (success, no errors).
 
@@ -105,6 +106,19 @@ We just invoked C functions from wsh dynamically, without compilation, and witho
 
 ### Registering a custom binfmt for .wsh scripts
 
-Linux allows to define a binfmt so that the interpreter path can be ommited in wsh scripts. Any file named with the ".wsh" extention and executed will then be executed via the wsh interpreter automatically.
+Linux allows to define a binfmt so that the interpreter path can be ommited in wsh scripts. Any file named with the ".wsh" extension and executed will then be executed via the wsh interpreter automatically.
 
+This is achieve via the following command:
+
+	sudo update-binfmts --package wsh --install wsh /usr/bin/wsh --extension wsh
+
+
+You can verify if this command worked by viewing the corresponding entry under /proc :
+
+	jonathan@blackbox:~$ cat /proc/sys/fs/binfmt_misc/wsh 
+	enabled
+	interpreter /usr/bin/wsh
+	flags: 
+	extension .wsh
+	jonathan@blackbox:~$ 
 
