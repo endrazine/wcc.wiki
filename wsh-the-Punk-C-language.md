@@ -72,6 +72,8 @@ This is made possible by the fact that wsh doesn't need to know the exact type o
 
 It is also worth noticing that arguments have no explicit types. This is made possible by the Lua typing mechanism.
 
+Comments start with the "--" marker, and end with the line return as in lua.
+
 Let us now call this script with wsh, using sshd (and its dependancies) as the API provided for all the functions we will use:
 
 
