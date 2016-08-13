@@ -70,7 +70,26 @@ You will next need to unpack it using the following command:
 
 	tar -xvzf linaro-saucy-developer-20140410-652.tar.gz
 
-This will unpack the chroot environment in the current directory.
+This will unpack the chroot environment into a new directory named binary the current directory.
+
+Let's rename the output folder to simply chroot:
+
+	jonathan@blackbox:/home2/linaro$ mv binary/ chroot/
+	jonathan@blackbox:/home2/linaro$
+
+We will now download the source code of wcc into the arm chroot:
+
+	jonathan@blackbox:/home2/linaro$ cd chroot
+	jonathan@blackbox:/home2/linaro/chroot$ git clone https://github.com/endrazine/wcc.git
+	Cloning into 'wcc'...
+	remote: Counting objects: 672, done.
+	remote: Compressing objects: 100% (327/327), done.
+	remote: Total 672 (delta 361), reused 648 (delta 337), pack-reused 0
+	Receiving objects: 100% (672/672), 7.09 MiB | 1.40 MiB/s, done.
+	Resolving deltas: 100% (361/361), done.
+	Checking connectivity... done.
+	jonathan@blackbox:/home2/linaro/chroot$ 
+
 
 ## Chrooting to a ARM chroot
 
