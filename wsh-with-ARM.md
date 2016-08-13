@@ -37,6 +37,11 @@ You may like to read the manpage for the update-binfmts utility:
 
 	man update-binfmts
 
+To register a binfmt_misc for ARM, you can run the following command as root:
+
+	echo   ':arm:M::\x7fELF\x01\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x28\x00:\xff\xff\xff\xff\xff\xff\xff\x00\xff\xff\xff\xff\xff\xff\x00\xff\xfe\xff\xff\xff:/usr/bin/qemu-arm:OC' > /proc/sys/fs/binfmt_misc/register 
+
+
 ## Downloading a ARM filesystem
 
 Examples are provided at https://wiki.debian.org/QemuUserEmulation
