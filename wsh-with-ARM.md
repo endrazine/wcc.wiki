@@ -134,17 +134,11 @@ lua5.2_5.2.3-1.1_armhf.deb
 libiberty-dev_20160215-1_armhf.deb
 
 
-## Cross compiling to ARM
+## Compiling on ARM
 
-Some Makefiles are available to cross compile to other targets.
+From the root wcc directory, simply type:
 
-From the wsh source directory, you can try:
-
-	make -f Makefile-arm 
-
-or depending on your cross compiler:
-
-	make -f Makefile-linaro
+	make
 
 ## Running wsh ARM
 
