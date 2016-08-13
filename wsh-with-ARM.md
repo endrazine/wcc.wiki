@@ -63,12 +63,12 @@ More examples are available at https://wiki.debian.org/QemuUserEmulation
 
 Let's first download a ARM filesystem :
 
-	wget -c https://releases.linaro.org/14.04/ubuntu/panda/linaro-saucy-developer-20140410-652.tar.gz
+	jonathan@blackbox:/home2/linaro$ wget -c https://releases.linaro.org/14.04/ubuntu/panda/linaro-saucy-developer-20140410-652.tar.gz
 
 This should download a file named linaro-saucy-developer-20140410-652.tar.gz in the current directory.
 You will next need to unpack it using the following command:
 
-	tar -xvzf linaro-saucy-developer-20140410-652.tar.gz
+	jonathan@blackbox:/home2/linaro$ tar -xvzf linaro-saucy-developer-20140410-652.tar.gz
 
 This will unpack the chroot environment into a new directory named binary the current directory.
 
