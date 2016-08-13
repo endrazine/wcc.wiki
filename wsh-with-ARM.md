@@ -255,6 +255,7 @@ process with a pid of 12544.
 
 We can see qemu-arm-static (and Intel x86_64 executable), /home2/linaro/chroot/usr/bin/wsh (an ARM executable), libssl.so and its dependencies (ARM shared libraries) all sharing a single address space.
 
+There is also no Intel libc on the address space, so our call to getpid() in the previous demo actually came from the ARM C library.
 
 Debugging should now work as usual, transparently converting ARM into Intel x86_64 thanks to qemu. Wsh does its best to hide its presence, and so does qemu.
 For instance, displaying the section headers provides the following output:
@@ -423,3 +424,4 @@ For instance, displaying the section headers provides the following output:
 	> 
 
 
+All of the wsh commands and API are similarly supported under ARM.
