@@ -57,9 +57,20 @@ You can verify this last command worked properly by displaying the associated en
 
 You can now run ARM applications directly as normal Intel programs : qemu-arm-static will transparently handle the binary translation.
 
+More examples are available at https://wiki.debian.org/QemuUserEmulation
+
 ## Downloading a ARM filesystem
 
-Examples are provided at https://wiki.debian.org/QemuUserEmulation
+Let's first download a ARM filesystem :
+
+	wget -c https://releases.linaro.org/14.04/ubuntu/panda/linaro-saucy-developer-20140410-652.tar.gz
+
+This should download a file named linaro-saucy-developer-20140410-652.tar.gz in the current directory.
+You will next need to unpack it using the following command:
+
+	tar -xvzf linaro-saucy-developer-20140410-652.tar.gz
+
+This will unpack the chroot environment in the current directory.
 
 ## Chrooting to a ARM chroot
 
