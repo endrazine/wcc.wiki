@@ -39,8 +39,23 @@ You may like to read the manpage for the update-binfmts utility:
 
 To register a binfmt_misc for ARM, you can run the following command as root:
 
-	echo   ':arm:M::\x7fELF\x01\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x28\x00:\xff\xff\xff\xff\xff\xff\xff\x00\xff\xff\xff\xff\xff\xff\x00\xff\xfe\xff\xff\xff:/usr/bin/qemu-arm:OC' > /proc/sys/fs/binfmt_misc/register 
+	echo   ':arm:M::\x7fELF\x01\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x28\x00:\xff\xff\xff\xff\xff\xff\xff\x00\xff\xff\xff\xff\xff\xff\x00\xff\xfe\xff\xff\xff:/usr/bin/qemu-arm-static:OC' > /proc/sys/fs/binfmt_misc/register 
 
+
+You can verify this last command worked properly by displaying the associated entry in /proc:
+
+
+	root@blackbox:/proc/sys/fs/binfmt_misc# cat qemu-arm
+	enabled
+	interpreter /usr/bin/qemu-arm-static
+	flags: OC
+	offset 0
+	magic 7f454c4601010100000000000000000002002800
+	mask ffffffffffffff00fffffffffffffffffeffffff
+	root@blackbox:/proc/sys/fs/binfmt_misc# 
+
+
+You can now run ARM applications directly as normal Intel programs : qemu-arm-static will transparently handle the binary translation.
 
 ## Downloading a ARM filesystem
 
