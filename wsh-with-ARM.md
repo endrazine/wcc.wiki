@@ -24,13 +24,13 @@ The remaining of this page will guide you to the steps involved in getting
 the Witchcraft Compiler Collection cross compiled for ARM and get your first ARM
 applications debugged within wsh.
 
-### Registering a binfmt for qemu-arm-static
+### Registering a binfmt_misc for qemu-arm-static
 
-Registering a custom binfmt for qemu-arm-static
+Registering a custom binfmt_misc for qemu-arm-static
 allows to run ARM applications normally on a Linux
 x86_64 processor. The mechanism happens at kernel level,
 the interpreter chosen by the kernel for ARM binaries
-once this binfmt is registered will be the qemu-arm-static
+once this binfmt_misc is registered will be the qemu-arm-static
 binary.
 
 You may like to read the manpage for the update-binfmts utility:
@@ -137,7 +137,7 @@ for us:
 We are now running ARM binaries on top of our Linux cpu, without a full VM.
 
 
-## Downloading dependencies
+## Downloading WCC dependencies
 
 You will need to install some dependencies to get WCC compiled
 inside your chroot. In addition to a working c toolchain, you
@@ -165,7 +165,7 @@ You can use the commands below to download all the dependencies into /tmp/depend
 
 We are now ready to build WCC on ARM.
 
-## Compiling on ARM
+## Compiling WCC on ARM
 
 From the root wcc directory, simply type:
 
