@@ -152,6 +152,18 @@ libc6-dev-armel-cross_2.15-0ubuntu9cross1.82_all.deb
 lua5.2_5.2.3-1.1_armhf.deb
 libiberty-dev_20160215-1_armhf.deb
 
+You can use the commands below to download all the dependencies into /tmp/dependancies and get them installed inside your ARM chroot:
+
+	mkdir -p /tmp/dependancies
+	cd /tmp/dependancies
+	wget -c https://launchpad.net/ubuntu/+source/binutils/2.24-5ubuntu3/+build/5912085/+files/binutils-dev_2.24-5ubuntu3_armhf.deb
+	wget -c http://archive.ubuntu.com/ubuntu/pool/universe/a/armel-cross-toolchain-base/libc6-dev-armel-cross_2.15-0ubuntu9cross1.82_all.deb
+	wget -c http://ftp.gnome.org/mirror/raspbian/raspbian/pool/main/l/lua5.2/lua5.2_5.2.3-1.1_armhf.deb
+	wget -c http://ftp.gnome.org/mirror/cdimage/snapshot/20050323/Debian/pool/main/libi/libiberty/libiberty-dev_20160215-1_armhf.deb
+	sudo dpkg -i *.deb
+	cd -
+
+We are now ready to build WCC on ARM.
 
 ## Compiling on ARM
 
