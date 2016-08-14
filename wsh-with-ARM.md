@@ -461,3 +461,9 @@ For instance, displaying the section headers provides the following output:
 
 
 All of the wsh commands and API are similarly supported under ARM.
+
+
+## Important Note
+
+Gdb, strace or ltrace will not work within the qemu usermode emulator since ptrace() is not supported. To the contrary, wsh doesn't use ptrace() and is fully supported.
+
