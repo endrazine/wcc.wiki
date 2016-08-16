@@ -130,9 +130,9 @@ We can now execute this script on any ELF executable or shared library by passin
 
 
 
-### Registering a custom binfmt for .wsh scripts
+### Registering a custom binfmt_misc for .wsh scripts
 
-Linux allows to define a binfmt so that the interpreter path can be ommited in wsh scripts. Any file named with the ".wsh" extension and executed will then be executed via the wsh interpreter automatically.
+Linux allows to define a binfmt_misc so that the interpreter path can be ommited in wsh scripts. Any file named with the ".wsh" extension and executed will then be executed via the wsh interpreter automatically.
 
 This is achieve via the following command:
 
