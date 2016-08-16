@@ -71,7 +71,7 @@ Conventionally, wsh scripts names end with the ".wsh" extension.
 
 This script attempts to open the /etc/password file and read 100 bytes of its content into a buffer of 1024 bytes pre allocated in the heap. This content is then displayed, the allocated heap memory freed and the opened file descriptor closed, before exiting with return value 0 (success, no errors).
 
-The first line of the script instructs the linux kernel where to find the interpreter to execute it. We set this line to the full path of wsh.
+The first line of the script, named a Shebang, instructs the linux kernel where to find the interpreter to execute it when invoking the script directly in an execve() or equivalent system call. We set this line to the full path of wsh.
 
 A few things are worth noticing : the open function is only given one parameter when the POSIX standard specifies 2 or 3 :
 
