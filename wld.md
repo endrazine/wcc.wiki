@@ -2,14 +2,13 @@
 wld takes an ELF executable as an input and modifies it to create a shared library.
 #### wld command line options
 	jonathan@blackbox:~$ wld
-	Witchcraft Compiler Collection (WCC) version:0.0.1    (23:11:13 Jul 21 2016)
+	Witchcraft Compiler Collection (WCC) version:0.0.6    (18:10:51 May 10 2024)
 
-	Usage: wld [options] file
+	Usage: wld -libify [-noinit] file
 
-	options:
-
-	    -libify          Set Class to ET_DYN in input ELF file.
-
+	Options:
+	    -libify          Transform executable into shared library.
+	    -noinit          Ignore constructors and desctructors in output library.
 	jonathan@blackbox:~$ 
 #### Example usage of wld
 The following example libifies the executable /bin/ls into a shared library named /tmp/ls.so.
