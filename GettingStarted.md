@@ -22,7 +22,7 @@ The Witchcraft Compiler Collection requires the following software to be install
 ### Installing requirements on Ubuntu/Debian
 Under ubuntu/debian those dependancies can be installed with the following command:
 
-    sudo apt-get install clang libbfd-dev uthash-dev libelf-dev libcapstone-dev libreadline6 libreadline6-dev libiberty-dev libgsl-dev
+    sudo apt-get install -y clang libbfd-dev uthash-dev libelf-dev libcapstone-dev  libreadline-dev libiberty-dev libgsl-dev build-essential git debootstrap file
 
 ## Building and Installing:
 #### Building WCC
