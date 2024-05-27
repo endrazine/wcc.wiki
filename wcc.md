@@ -4,7 +4,7 @@ The wcc compiler takes binaries (ELF, PE, ...) as an input and creates valid ELF
 
 #### wcc command line options
 	jonathan@blackbox:~$ wcc
-	Witchcraft Compiler Collection (WCC) version:0.0.1    (01:47:53 Jul 29 2016)
+	Witchcraft Compiler Collection (WCC) version:0.0.6    (18:10:50 May 10 2024)
 
 	Usage: wcc [options] file
 
